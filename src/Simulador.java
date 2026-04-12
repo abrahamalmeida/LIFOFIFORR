@@ -59,6 +59,7 @@ public class Simulador {
         long finTime = System.nanoTime();
         double tiempoEjecucionMs = (finTime - inicioTime) / 1e6;
 
+        lista.sort(Comparator.comparing(p -> p.nombre));
 
         // Armamos el reporte con los resultados y sus promedios
         double sumT = 0, sumE = 0, sumI = 0;
